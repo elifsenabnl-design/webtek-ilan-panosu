@@ -1,0 +1,37 @@
+:root {
+  --ton: 46;
+  --ana: hsl(var(--ton) 60% 35%);
+  --arka: #fafaf7;
+  --metin: #222;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--metin);
+  background: var(--arka);
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1, h2 {
+  color: var(--ana);
+}
+
+a {
+  color: var(--ana);
+}
+
+button {
+  background: var(--ana);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+label {
+  display: inline-block;
+  min-width: 12rem;
+}
