@@ -49,3 +49,14 @@ label {
   padding: 1rem;
   background: white;
 }
+.suzgec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.suzgec label {
+  min-width: 0;
+}
