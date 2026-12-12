@@ -35,3 +35,17 @@ label {
   display: inline-block;
   min-width: 12rem;
 }
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+#ilanlar li {
+  border: 1px solid hsl(var(--ton) 30% 80%);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background: white;
+}
